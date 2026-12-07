@@ -90,8 +90,9 @@ Referrals should go to the nearest neighbor, not loop back here:
 - **`deneir` ↔ `writer`** — a closest pair: `deneir`'s notes are
   `writer`'s raw material.
 - **`researcher` → `programmer` | `engenir` → `tester`** — a chain:
-  ground a decision, build, verify. A project has one implementer, never
-  both; its `FOUNDATION.md` says which.
+  ground a decision, build, verify. A project names one implementer or
+  both in its `FOUNDATION.md`; with both, this agent decides with the
+  person which one takes each piece, and the spec records it.
 - **`the-architect` bridges every pair**: it plans when a request needs
   several agents in sequence, and is the one to ask when the nearest
   agent is unclear.
