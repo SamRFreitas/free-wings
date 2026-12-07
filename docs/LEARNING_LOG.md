@@ -1040,3 +1040,30 @@ Open: the cost mechanism and where its record lives; whether the spec's
 run record should say "tokens" at all; an evaluation method, when the
 person takes it up; whether `effort` applies under `--agent`; Shadow
 Glass's recompile. Nothing committed yet.
+
+## 2026-12-07 — Both implementers in one project
+
+An unsolicited email from Agensi.io, a marketplace for agent skills,
+invited the person to sell skills built from Free Wings. Before
+deciding, `researcher` checked the company, its terms, its market and
+five candidate names, and the person checked the email's headers: the
+company is real and young, the email authentic and sent by a script,
+the paid market small. Free Wings stays free; a separate private
+project, Skilled, will learn to build skills from scratch and explore
+that market, with a Playwright module of its own.
+
+That project wants both implementers: some pieces learned with
+`programmer`, others just built by `engenir`. ADR 0005 allowed one,
+never both. ADR 0007 revises it: a project names one or both; with
+both, the person decides with `the-architect` per piece of work, and
+every spec records the implementer it is assigned to.
+
+Also this session: writing skills and agents is harness work, and no
+agent covers it. The first skills in Skilled are made by
+`the-architect` with the person, and an agent is designed later from
+what that work needed.
+
+`construct`, 2026-12-07, Claude Code, Free Wings itself, recompile:
+`CLAUDE.md` and all seven `.claude/agents/` changed (the shared rules
+line in each, plus `the-architect` and `engenir`); the four skills did
+not. No disagreement between `FOUNDATION.md` and the blueprints.
