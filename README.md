@@ -25,7 +25,7 @@ model when an AI assistant is involved: it explains a concept and its
 trade-offs *before* asking for a decision, instead of deciding quietly
 and reporting afterward. A project that wants something built rather
 than learned can opt out of the teaching by choosing `engenir` as its
-implementer.
+implementer, or name both and choose per piece of work.
 
 Neither name needs to be spelled out for the spirit to come through —
 "free" and "wings" carry it on their own, in both English and
@@ -97,7 +97,7 @@ whatever comes after it. Every project under this harness:
      first, then implements in small pieces.
    - [`engenir`](hangar/blueprints/agents/engenir.md) — implements
      without teaching, for a project that wants it built rather than
-     learned. Each project picks one of the two as its implementer.
+     learned. Each project names one of the two as its implementer, or both.
    - [`tester`](hangar/blueprints/agents/tester.md) — verifies what the
      project's implementer just built.
    - [`researcher`](hangar/blueprints/agents/researcher.md) — grounds a
