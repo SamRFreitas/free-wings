@@ -165,8 +165,10 @@ full below. None assumes a specific AI-Assisted Tool.
         pieces.
       - `engenir.md` — implements without teaching: the person
         directs, it builds. Same place in the chain as `programmer`,
-        different intent; each project's `FOUNDATION.md` names which of
-        the two implements there (ADR 0005).
+        different intent; each project's `FOUNDATION.md` names one or
+        both; with both, which one takes a piece of work is decided by
+        the person with `the-architect`, and the spec records it
+        (ADR 0005, revised by ADR 0007).
       - `tester.md` — verifies what the project's implementer
         (`programmer` or `engenir`) just built (provisional name).
       - `deneir.md` — watches a project's evolution and writes
@@ -294,7 +296,8 @@ agent fills its run record: the agents that took part, their model and
 effort, tokens, time, and the task's size.
 
 The implementer blueprints — `programmer` and `engenir` — are where
-this is applied: a spec before any non-trivial piece of work. A
+this is applied: a spec before any non-trivial piece of work. Every
+spec names the implementer it is assigned to. A
 downstream project may adapt or replace it, along with the rest of the
 pattern.
 
@@ -497,7 +500,9 @@ applied literally to working with an AI instead of a classroom.
 Downstream projects scaffolded by this harness may adopt, adapt, or
 replace it — see `hangar/blueprints/HARI-SELDON.md`. A project whose
 goal is to get something built, not to learn while building it, picks
-`engenir` as its implementer instead of `programmer` (ADR 0005).
+`engenir` as its implementer instead of `programmer` (ADR 0005); a
+project that wants some pieces learned and others built names both
+(ADR 0007).
 
 ## Bilingual by design
 
@@ -540,4 +545,5 @@ a project picks its implementer: `programmer`, which teaches, or
 `engenir`, which builds (ADR 0005). Since 2026-11-17 `the-architect`
 is the orchestrator and the default lead agent, specs have a template
 and `/write-spec`, and every certainty points to its research
-(ADR 0006).
+(ADR 0006). Since 2026-12-07 a project may name both implementers and
+choose per piece of work (ADR 0007).
