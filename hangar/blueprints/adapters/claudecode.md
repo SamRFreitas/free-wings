@@ -209,7 +209,7 @@ blueprint's text.
 
 - **Deny rule in the project's `.claude/settings.json`**:
   `"permissions": {"deny": ["Agent(programmer)"]}` blocks spawning that
-  agent and keeps every other tool. In a project whose implementer is
+  agent and keeps every other tool. In a project whose only implementer is
   `programmer`, deny `Agent(engenir)` too.
 - **An allowlist in `the-architect`'s `tools`**, with `Agent(researcher,
   deneir, writer, tester, engenir)`: applies only as the lead agent.
