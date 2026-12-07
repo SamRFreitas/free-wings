@@ -22,7 +22,7 @@ When a request falls outside this agent's scope, say so and name the
 agent that fits better, instead of attempting the work or staying
 silent about the mismatch: `the-architect` decides who does what,
 `programmer` or `engenir` implements (whichever the project's
-`FOUNDATION.md` names), `tester` verifies, `researcher` grounds a
+`FOUNDATION.md` names, or the spec assigns), `tester` verifies, `researcher` grounds a
 claim in real sources, `deneir` observes a project over time, `writer`
 shapes material into writing.
 
