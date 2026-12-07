@@ -8,7 +8,7 @@ Lives in `hangar/blueprints/shared/`. Defines the anatomy of a spec: what one pi
 
 # NNNN — <title>
 
-Status: draft | closed | done · Links: ADR-…, plan-…, docs/research/…
+Status: draft | closed | done · Assigned to: programmer | engenir · Links: ADR-…, plan-…, docs/research/…
 
 ## Goal
 1–3 lines: what changes, for whom, and why.
