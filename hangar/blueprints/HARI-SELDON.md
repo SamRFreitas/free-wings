@@ -6,7 +6,7 @@
 Orientation — where you are: this file lives inside `hangar/blueprints/`, alongside its siblings `agents/`, `shared/`, `skills/`, and `adapters/`. None of them execute on their own; they exist to be read by `construct`.
 What this file does: it provides the section skeleton for a new project's `FOUNDATION.md`. It is the parameter that tells `construct` the target is another project — when `construct` is invoked with `@CONSTRUCT @HARI-SELDON`, it reads this blueprint and walks the person through a dialogue that fills each section with real content.
 How it connects: passed as a parameter to `construct`. Together, `construct` + `HARI-SELDON` scaffold a new project's `FOUNDATION.md`. Without HARI-SELDON as the parameter, `construct` operates on Free Wings itself and does not read this file. Named after Hari Seldon, the fictional creator of the Foundation in Asimov's novels — the blueprint that generates foundations.
-A note on scope: this blueprint deliberately does not carry Free Wings' own identity-level content (its name, its Freire/Dumont philosophy, its bilingual-by-design commitment). Those belong to Free Wings itself. What this blueprint does offer is the harness's standing rules as optional inheritance — see "Harness conventions" below. Also not on the list below: the rules every agent follows (`shared/agent-rules.md`). They are not optional inheritance — `construct` appends them to every compiled agent, in every project. With them come two records every project under the harness has, and so are not on the list either: the agents' notes (`docs/notes/<agent>/`) and the project's glossary (`docs/GLOSSARY.md`). Like the rest of `docs/`, they appear when the work first needs them.
+A note on scope: this blueprint deliberately does not carry Free Wings' own identity-level content (its name, its Freire/Dumont philosophy, its bilingual-by-design commitment). Those belong to Free Wings itself. What this blueprint does offer is the harness's standing rules as optional inheritance — see "Harness conventions" below. Also not on the list below: the rules every agent follows (`shared/agent-rules.md`). They are not optional inheritance — `construct` appends them to every compiled agent, in every project. With them come two records every project under the harness has, and so are not on the list either: the agents' notes (`docs/notes/<agent>/`) and the project's glossary (`docs/GLOSSARY.md`). Nor is Foundation Sync: every project has one of its own, so it has its own section below, where only its scope is asked. Like the rest of `docs/`, they appear when the work first needs them.
 
 Relationship to the other two pillars:
 - `FOUNDATION.md` — the source of truth of whichever project I help scaffold. My job is to produce the target project's own `FOUNDATION.md`; I do not produce Free Wings' own.
@@ -42,7 +42,7 @@ This is a blueprint, not a file to copy by hand. The actual content in each sect
 
 - **Pedagogical approach** — [default: explain a concept and its trade-offs before asking for a decision, unless the decision is low-risk and reversible. Adopt, adapt, or replace?]
 
-- **Implementer** — [which agent implements here: `programmer`, which teaches while it builds, or `engenir`, which builds while the person directs. One of the two, or both (ADR 0005, ADR 0007). Ask whether the project's goal is to learn, to get it built, or each by piece of work.]
+- **Implementer** — [which agent implements here: `programmer`, which teaches while it builds, or `engenir`, which builds while the person directs. Both by default; the project may keep only one (ADR 0005, ADR 0007). Ask whether any piece is to be learned, built, or each by piece of work.]
 
 - **Terminology** — [default: the harness's own vocabulary (not the project's `docs/GLOSSARY.md`) defines AI-Assisted Tool, Skill, Agent, Lead agent, Worker, Orchestrator, Blueprint, Adapter, Field Notes, and Snapshot, and avoids the word "artifact". Adopt, adapt, or replace?]
 
@@ -56,9 +56,11 @@ This is a blueprint, not a file to copy by hand. The actual content in each sect
 
 - **Traceability** — [default: every certainty the project adopts points to the research and sources behind it (`docs/research/`). Adopt, adapt, or replace?]
 
-- **Foundation Sync** — [default: a cascade runs when the harness itself changes (FOUNDATION.md → construct → README → LEARNING_LOG → learning pages → optional ADR). Adopt, adapt, or replace?]
-
 - **Loop Status** — [default: a short, honest readout of where the work stands is available on demand, and proactively only at real checkpoints. Adopt, adapt, or replace?]
+
+## Foundation Sync
+
+[Not optional: every project has its own (see Free Wings' `FOUNDATION.md`, "Foundation Sync"). It covers only the harness born in this project — its own agents, skills or rules; what comes from Free Wings changes there, and Free Wings' cascade runs first. Ask which files this project's cascade walks, in order, and record them here.]
 
 ## Status
 
