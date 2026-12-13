@@ -165,8 +165,8 @@ full below. None assumes a specific AI-Assisted Tool.
         pieces.
       - `engenir.md` — implements without teaching: the person
         directs, it builds. Same place in the chain as `programmer`,
-        different intent; each project's `FOUNDATION.md` names one or
-        both; with both, which one takes a piece of work is decided by
+        different intent; each project's `FOUNDATION.md` names both by
+        default, or keeps only one; with both, which one takes a piece of work is decided by
         the person with `the-architect`, and the spec records it
         (ADR 0005, revised by ADR 0007).
       - `tester.md` — verifies what the project's implementer
@@ -310,10 +310,12 @@ only one of the files describing it gets updated. **Foundation Sync** is
 the cascade that prevents it. This section is its only full definition;
 The Architect owns running it.
 
-**Scope.** Free Wings itself. A target project regulates itself, runs
-the cascade only if its own `FOUNDATION.md` adopted it, and keeps that
-`FOUNDATION.md` as the record that survives a change of AI-Assisted
-Tool.
+**Scope.** Free Wings itself, for the harness every project inherits.
+Every target project also has a Foundation Sync of its own, not
+optional, for the harness that is only its own — agents, skills or
+rules born there; its `FOUNDATION.md` states that scope and keeps the
+record that survives a change of AI-Assisted Tool. When a change
+touches both, Free Wings' cascade runs first.
 
 **Trigger.** Any dialogue that changes how the harness works: a new,
 renamed or retooled agent, a change in what an agent does or may do, a
@@ -498,11 +500,10 @@ veto, rather than blocking progress on an answer the person has no way
 to evaluate confidently yet. This is Freire's dialogic principle,
 applied literally to working with an AI instead of a classroom.
 Downstream projects scaffolded by this harness may adopt, adapt, or
-replace it — see `hangar/blueprints/HARI-SELDON.md`. A project whose
-goal is to get something built, not to learn while building it, picks
-`engenir` as its implementer instead of `programmer` (ADR 0005); a
-project that wants some pieces learned and others built names both
-(ADR 0007).
+replace it — see `hangar/blueprints/HARI-SELDON.md`. A new project
+names both implementers by default — `programmer` for the pieces it
+wants to learn, `engenir` for those it wants built — and may keep only
+one (ADR 0005, ADR 0007).
 
 ## Bilingual by design
 
@@ -546,4 +547,6 @@ a project picks its implementer: `programmer`, which teaches, or
 is the orchestrator and the default lead agent, specs have a template
 and `/write-spec`, and every certainty points to its research
 (ADR 0006). Since 2026-12-07 a project may name both implementers and
-choose per piece of work (ADR 0007).
+choose per piece of work (ADR 0007). Since 2026-12-13 a new project
+names both implementers by default and has a Foundation Sync of its
+own (ADR 0008); Shadow Glass and Chacal predate this.
