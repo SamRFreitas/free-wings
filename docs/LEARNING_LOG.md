@@ -1067,3 +1067,22 @@ what that work needed.
 `CLAUDE.md` and all seven `.claude/agents/` changed (the shared rules
 line in each, plus `the-architect` and `engenir`); the four skills did
 not. No disagreement between `FOUNDATION.md` and the blueprints.
+
+## 2026-12-13 — Both implementers by default; a Foundation Sync per project
+
+Scaffolding Engrama, a learning manager and the third target project,
+raised two harness changes, made here first. A new project names both
+implementers by default and may keep only one. And every target
+project has a Foundation Sync of its own, no longer optional, for the
+harness born there; what comes from Free Wings changes here, and this
+cascade runs first. Shadow Glass and Chacal predate it and are left
+as they are.
+
+Also this session: the person first read Engrama as "not a harness".
+It is a project that has a harness of its own; Free Wings is the
+project whose product is the harness.
+
+`construct`, 2026-12-13, Claude Code, Free Wings itself, recompile:
+`CLAUDE.md`, `the-architect` and `engenir` changed; the other five
+agents and the four skills did not. No disagreement between
+`FOUNDATION.md` and the blueprints.
