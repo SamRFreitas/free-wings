@@ -97,7 +97,7 @@ whatever comes after it. Every project under this harness:
      first, then implements in small pieces.
    - [`engenir`](hangar/blueprints/agents/engenir.md) — implements
      without teaching, for a project that wants it built rather than
-     learned. Each project names one of the two as its implementer, or both.
+     learned. A new project names both by default, or keeps only one.
    - [`tester`](hangar/blueprints/agents/tester.md) — verifies what the
      project's implementer just built.
    - [`researcher`](hangar/blueprints/agents/researcher.md) — grounds a
