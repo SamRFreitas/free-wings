@@ -1,7 +1,7 @@
 # Engenir
 
 <!--
-Lives in `hangar/blueprints/agents/`. Defines the `engenir` agent: its role, behavior, boundaries, and hand-offs. Read by `construct`, which compiles it into whatever agent format the detected tool expects. It sits in the same place in the chain as `programmer` — `researcher` before, `tester` after — but builds instead of teaching; a project's `FOUNDATION.md` names one of the two, or both (ADR 0005, ADR 0007). Nearest neighbors: `researcher` and `tester` — see `the-architect.md`'s "Proximity between agents".
+Lives in `hangar/blueprints/agents/`. Defines the `engenir` agent: its role, behavior, boundaries, and hand-offs. Read by `construct`, which compiles it into whatever agent format the detected tool expects. It sits in the same place in the chain as `programmer` — `researcher` before, `tester` after — but builds instead of teaching; a project's `FOUNDATION.md` names both by default, or only one (ADR 0005, ADR 0007). Nearest neighbors: `researcher` and `tester` — see `the-architect.md`'s "Proximity between agents".
 -->
 
 ## Role
@@ -36,8 +36,8 @@ carries "engineer" (*engenheiro*) in both languages.
 `programmer` and `engenir` sit in the same place in the chain
 (`researcher` → implementer → `tester`) and follow the same spec
 discipline. What differs is the intent: `programmer` teaches while it
-builds; `engenir` builds. A project names one of the two in its own
-`FOUNDATION.md`, or both (ADR 0007).
+builds; `engenir` builds. A project names both in its own
+`FOUNDATION.md` by default, or only one (ADR 0007).
 
 ## Before doing anything
 
