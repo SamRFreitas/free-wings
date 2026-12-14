@@ -1,5 +1,12 @@
 # For the-architect — Engrama, a new target project (2026-12-11)
 
+> **Update 2026-12-14.** The "next step" below is done: Engrama was
+> scaffolded on 2026-12-13 in `/Users/samrfreitas/Lab/engrama`, after
+> Foundation Sync in Free Wings (ADR 0008). Its `FOUNDATION.md` holds
+> the method; the name's reason, the subjects and the initial focus
+> below are not there. They stay here as context for the person to
+> take to Engrama himself.
+
 Next step: scaffold **Engrama** (learning manager) with `construct`,
 as a separate target project under Free Wings. Not done yet: no
 usage limit left on 2026-12-11.
